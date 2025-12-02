@@ -296,7 +296,7 @@ const getThemeStyles = (theme) => {
       textAlign: 'center',
       flex: 1,
       // Adjust alignment for back button space
-      marginRight: IS_SMALL_SCREEN ? -40 : -50,
+      marginRight: IS_SMALL_SCREEN ? 10 : 10,
     },
 
     ageCardContainer: {
@@ -1403,16 +1403,30 @@ const PrivacyPolicyScreen = React.memo(({ handleNavigation, styles }) => (
             <Text style={styles.resultTitle}>Privacy Policy</Text>
             <View style={{ width: 50 }} />
         </View>
+
         <Text style={styles.legalTitle}>Data Privacy & Usage</Text>
+
         <Text style={styles.legalText}>
-            AgeMate (this application) is a client-side calculator. All date inputs (Date of Birth, As-Of date, etc.) are processed locally on your device.
+            AgeMate – Exact Age Calculator is a fully offline application. All date inputs such as Date of Birth 
+            and As-Of Date are processed directly on your device. The app does not collect, store, transmit, or 
+            share any personal data.
         </Text>
+
         <Text style={styles.legalText}>
-            We do not collect, store, transmit, or share any personal date inputs or results used within the calculator function. Your data remains solely with you.
+            This application does not connect to the internet, does not use third-party services, and does not 
+            include advertising or analytics. All calculations and preferences remain strictly on your device.
         </Text>
+
         <Text style={styles.legalText}>
-            The application uses the device's theme setting to determine the preferred light or dark mode, which is also processed locally.
+            AgeMate may read your device's system theme (light or dark mode) to adjust its appearance accordingly. 
+            This preference is handled locally and does not involve any data collection or transmission.
         </Text>
+
+        <Text style={styles.legalText}>
+            As an offline tool, AgeMate ensures that your privacy is fully protected at all times, as no external 
+            servers or online systems are involved in its operation.
+        </Text>
+
         <Text style={styles.legalDate}>
             Last updated: Dec 2, 2025
         </Text>
@@ -1432,16 +1446,31 @@ const AboutScreen = React.memo(({ handleNavigation, styles }) => (
             <Text style={styles.resultTitle}>About AgeMate</Text>
             <View style={{ width: 50 }} />
         </View>
-        <Text style={styles.legalTitle}>About This Calculator</Text>
+
+        <Text style={styles.legalTitle}>About This App</Text>
+
         <Text style={styles.legalText}>
-            AgeMate is designed to calculate chronological age accurately by accounting for leap years and precise day/month differences. We aim to provide entertaining and precise time metrics based on your provided dates.
+            AgeMate – Exact Age Calculator is designed to provide highly accurate age calculations by considering 
+            leap years, varying month lengths, and precise day-by-day differences. Our goal is to offer a simple, 
+            reliable, and user-friendly tool for age and date calculations.
         </Text>
+
         <Text style={styles.legalText}>
-            The core feature is the Age Calculator, which provides your age in years, months, and days, along with fun metrics like total minutes lived and zodiac sign.
+            The core feature of AgeMate is the Age Calculator, which delivers your exact age in years, months, and days. 
+            It can also display additional insights such as total days lived, weeks lived, minutes lived, and even your 
+            zodiac sign.
         </Text>
+
         <Text style={styles.legalText}>
-            The Date Difference Tool helps you find the exact time span between any two dates.
+            The Date Difference Tool allows you to find the exact time span between any two dates, making it useful for 
+            events, timelines, reminders, planning, and general date-based calculations.
         </Text>
+
+        <Text style={styles.legalText}>
+            AgeMate is built to work smoothly offline, with performance-optimized calculations and an interface that 
+            adapts automatically to your device’s light or dark mode.
+        </Text>
+
         <Text style={styles.versionText}>
             Version 1.0.0
         </Text>
@@ -1516,17 +1545,35 @@ const TermsConditionsScreen = React.memo(({ handleNavigation, styles }) => (
 
         <Text style={styles.legalTitle}>Acceptance of Terms</Text>
         <Text style={styles.legalText}>
-            By using AgeMate, you agree to comply with and be bound by these Terms & Conditions. If you do not agree, please do not use the app.
+            By using AgeMate – Exact Age Calculator, you agree to these Terms & Conditions. 
+            If you do not agree with any part of these terms, please discontinue using the application.
         </Text>
 
-        <Text style={styles.legalTitle}>Usage</Text>
+        <Text style={styles.legalTitle}>Use of the Application</Text>
         <Text style={styles.legalText}>
-            AgeMate is intended solely as a personal age calculation tool. The app is provided “as-is” without warranties of any kind. You agree to use it responsibly and at your own risk.
+            AgeMate is intended for personal and informational purposes only. The results generated by the 
+            app depend solely on the dates entered by the user. While we strive for accuracy, these results 
+            should not be considered official, legal, medical, or professional advice.
+        </Text>
+
+        <Text style={styles.legalTitle}>Offline Operation</Text>
+        <Text style={styles.legalText}>
+            AgeMate is a fully offline application. It does not access the internet, does not send or receive 
+            any data, and does not utilize any external servers or online services.
         </Text>
 
         <Text style={styles.legalTitle}>Limitation of Liability</Text>
         <Text style={styles.legalText}>
-            AgeMate shall not be liable for any damages or losses arising from the use of the app or reliance on its results. All calculations are performed locally on your device.
+            AgeMate and its developers are not responsible for any inaccuracies, damages, losses, or 
+            consequences arising from the use of the app or reliance on its calculations. You agree to use 
+            the application at your own risk.
+        </Text>
+
+        <Text style={styles.legalTitle}>Modifications</Text>
+        <Text style={styles.legalText}>
+            We may update or modify these Terms & Conditions at any time to reflect improvements, changes, 
+            or compliance updates. Continued use of the application after changes indicates your acceptance 
+            of the updated terms.
         </Text>
 
         <Text style={styles.legalDate}>
@@ -1548,31 +1595,30 @@ const ContactUsScreen = React.memo(({ handleNavigation, styles }) => (
             <View style={{ width: 50 }} />
         </View>
 
-        <Text style={styles.legalTitle}>Get in Touch</Text>
+        <Text style={styles.legalTitle}>We’re Here to Help</Text>
         <Text style={styles.legalText}>
-            We’d love to hear from you! For any feedback, questions, or support, please reach out to us.
+            If you have questions, suggestions, or feedback regarding AgeMate – Exact Age Calculator,
+            feel free to reach out to us anytime. We value your input and aim to improve the app continuously.
         </Text>
 
-        <Text style={styles.legalTitle}>Email</Text>
+        <Text style={styles.legalTitle}>Email Support</Text>
         <Text style={styles.legalText}>
-            support@agemateapp.com
+            You can contact us via email at:
         </Text>
 
-        <Text style={styles.legalTitle}>Feedback</Text>
-        <Text style={styles.legalText}>
-            Share your suggestions or report any issues directly through the app or via email. We aim to respond within 48 hours.
+        <Text style={[styles.legalText, { fontWeight: 'bold', marginTop: 4 }]}>
+            support.agemate@gmail.com
         </Text>
 
-        <Text style={styles.legalTitle}>Follow Us</Text>
         <Text style={styles.legalText}>
-            Stay updated with the latest updates and features:
-            {"\n"}• Twitter: @AgeMateApp
-            {"\n"}• Instagram: @AgeMateApp
-            {"\n"}• Facebook: AgeMateApp
+            We typically respond within 24–48 hours.
+        </Text>
+
+        <Text style={styles.legalDate}>
+            Last updated: Dec 2, 2025
         </Text>
     </ScrollView>
 ));
-
 
 // --- V. MAIN APP CONTAINER ---
 
